@@ -1,4 +1,4 @@
-# saif_learning_path
+# scooter_app_new
 
 A new Flutter project.
 

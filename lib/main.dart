@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
-import 'package:scoot_app/widgets/main_layout.dart';
+// import 'package:google_fonts/google_fonts.dart';
 import 'pages/home_page.dart';
 import 'pages/about_page.dart';
 import 'pages/location_page.dart';
@@ -16,18 +15,18 @@ class ScootApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Scoot Landing',
+      title: 'Scooter App',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         primaryColor: const Color(0xFFF2A800),
-        textTheme: GoogleFonts.poppinsTextTheme(),
+        // textTheme: GoogleFonts.poppinsTextTheme(),
       ),
       initialRoute: '/',
       routes: {
         '/': (_) => HomePage(),
         '/about': (_) => AboutPage(),
-        '/location': (_) => const MainLayout(child: LocationPage()),
-        '/careers': (_) => const MainLayout(child: CareersPage()),
+        '/location': (_) => LocationPage(),
+        '/careers': (_) => CareersPage(),
       },
       // home: const HomePage(),
     );

@@ -28,10 +28,26 @@ migrate_working_dir/
 **/ios/Flutter/.last_build_id
 .dart_tool/
 .flutter-plugins-dependencies
+.packages
 .pub-cache/
 .pub/
 /build/
 /coverage/
+
+# IntelliJ related
+.idea/
+
+# Android specific
+**/android/app/debug.keystore
+
+# iOS
+Pods/
+
+# Visual Studio Code
+.vscode/
+
+# Other
+.DS_Store
 
 # Symbolication related
 app.*.symbols

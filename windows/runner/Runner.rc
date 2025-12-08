@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "saif_learning_path" "\0"
+            VALUE "FileDescription", "scooter_app_new" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "saif_learning_path" "\0"
+            VALUE "InternalName", "scooter_app_new" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "saif_learning_path.exe" "\0"
-            VALUE "ProductName", "saif_learning_path" "\0"
+            VALUE "OriginalFilename", "scooter_app_new.exe" "\0"
+            VALUE "ProductName", "scooter_app_new" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

@@ -1,4 +1,4 @@
-package com.example.saif_learning_path
+package com.example.scooter_app_new
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:scoot_app/pages/home_page.dart';
 
 class MainLayout extends StatelessWidget {
   final Widget child;
@@ -13,7 +12,7 @@ class MainLayout extends StatelessWidget {
       body: Stack(
         children: [
           Positioned.fill(child: child),
-          // Top Nav Bar
+          // Top Bar
           Positioned(
             top: 28,
             left: 20,

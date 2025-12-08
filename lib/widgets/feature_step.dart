@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
+// import 'package:flutter_svg/flutter_svg.dart';
 
 enum ArrowDirection { left, right }
 
@@ -101,7 +101,7 @@ class FeatureStep extends StatelessWidget {
 
     return LayoutBuilder(
       builder: (context, constraints) {
-        final width = constraints.maxWidth;
+        // final width = constraints.maxWidth;
         return Row(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
@@ -138,6 +138,7 @@ class FeatureStep extends StatelessWidget {
             width: 220,
             height: 200,
             decoration: BoxDecoration(
+              // ignore: deprecated_member_use
               color: Colors.blueGrey.withOpacity(0.08),
               shape: BoxShape.circle,
             ),
@@ -183,15 +184,15 @@ class FeatureStep extends StatelessWidget {
               ),
 
               // Round arrow head
-              Container(
-                width: 24,
-                height: 24,
-                child: Icon(
-                  isRight ? Icons.arrow_forward : Icons.arrow_back,
-                  color: Colors.white,
-                  size: 12,
-                ),
-              ),
+              // SizedBox(
+              //   width: 24,
+              //   height: 24,
+              //   child: Icon(
+              //     isRight ? Icons.arrow_forward : Icons.arrow_back,
+              //     color: Colors.white,
+              //     size: 12,
+              //   ),
+              // ),
             ],
           ),
         ),
@@ -202,22 +203,26 @@ class FeatureStep extends StatelessWidget {
   Widget _textBlock(BuildContext context) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisAlignment: MainAxisAlignment.center,
       children: [
         Text(
           title,
           style: const TextStyle(
-            fontFamily: 'SourceCodePro',
+            // fontFamily: 'SourceCodePro',
             fontSize: 28,
             fontWeight: FontWeight.w700,
           ),
         ),
         const SizedBox(height: 8),
-        Text(
-          body,
-          style: const TextStyle(
-            fontSize: 14,
-            color: Colors.black54,
-            height: 1.6,
+        SizedBox(
+          width: 300,
+          child: Text(
+            body,
+            style: const TextStyle(
+              fontSize: 12,
+              color: Colors.black54,
+              height: 1.6,
+            ),
           ),
         ),
         const SizedBox(height: 12),

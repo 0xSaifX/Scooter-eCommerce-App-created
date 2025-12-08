@@ -1,6 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="saif_learning_path"
+        android:label="scooter_app_new"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
